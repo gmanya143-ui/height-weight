@@ -1,0 +1,8 @@
+[project]
+name = "pro-2-simple-lr"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.13"
+dependencies = [
+    "ipykernel>=7.1.0",
+]
